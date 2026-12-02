@@ -6,7 +6,7 @@ DB_HOST=localhost
 DB_PORT=3306
 DB_USER=root
 DB_PASSWORD=change_me
-DB_NAME=attendance_db
+DB_NAME=attanenceapp
 
 # Auth
 JWT_SECRET=change_this_to_a_long_random_string
